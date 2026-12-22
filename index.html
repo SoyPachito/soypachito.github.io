@@ -21,7 +21,6 @@ header{padding:72px 0 40px}
 h1{font-size:clamp(2.3rem,6vw,4rem);line-height:1.08;letter-spacing:-.03em;margin:0 0 20px;max-width:15ch;text-wrap:balance}
 header p{color:var(--suave);font-size:1.15rem;max-width:56ch;margin:0 0 24px}
 h2{font-size:1.6rem;letter-spacing:-.015em;line-height:1.2;margin:0 0 10px}
-h2.grupo{margin:88px 0 24px}
 p{margin:0 0 16px;max-width:62ch}
 .hecho{color:var(--suave);font-size:.95rem}
 img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--linea)}
@@ -30,11 +29,11 @@ img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var
 .principal img{margin-bottom:28px}
 .fila{display:grid;grid-template-columns:1.25fr 1fr;gap:44px;align-items:center;margin-top:88px}
 .fila.inversa>:first-child{order:2}
-.dos{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .caja{background:var(--panel);border:1px solid var(--linea);border-radius:14px;padding:26px}
 .caja p:last-child{margin:0}
+.aparte{margin-top:88px}
 footer{margin-top:96px;padding:32px 0 56px;border-top:1px solid var(--linea);color:var(--suave)}
-@media(max-width:760px){header{padding:48px 0 32px}.fila,.dos{grid-template-columns:1fr;gap:24px}.fila{margin-top:64px}.fila.inversa>:first-child{order:0}h2.grupo{margin-top:64px}}
+@media(max-width:760px){header{padding:48px 0 32px}.fila{grid-template-columns:1fr;gap:24px}.fila{margin-top:64px}.fila.inversa>:first-child{order:0}}
 </style>
 </head>
 <body>
@@ -70,18 +69,20 @@ footer{margin-top:96px;padding:32px 0 56px;border-top:1px solid var(--linea);col
     <a href="https://github.com/SoyPachito/widgets-hyprland">Ver el código</a>
   </div>
 </section>
-<h2 class="grupo">Con código privado</h2>
-<section class="dos">
-  <div class="caja">
-    <h2>Mis Cobros</h2>
-    <p>App Android para llevar ventas, stock y cobros de un negocio pequeño, con respaldo automático y sincronización con Mercado Pago.</p>
-    <p class="hecho">Kotlin, Android. El código es privado porque maneja datos de clientes.</p>
+<section class="fila">
+  <img src="img/puerto.png" width="1000" height="625" loading="lazy" alt="Diagrama del clúster de Spark con master, workers y Jupyter">
+  <div>
+    <h2>Logs masivos de un puerto</h2>
+    <p>Simulador de 69 equipos portuarios que genera 10 millones de lecturas en paralelo y las procesa en un clúster de Spark.</p>
+    <p class="hecho">Python, PySpark, Docker</p>
+    <p class="hecho">Hecho en equipo con Mauricio Hernández, Pablo Manque, Raúl Muñoz, Ignacio Brizuela y Cristian Rojo.</p>
+    <a href="https://github.com/SoyPachito/puerto-coquimbo-logs">Ver el código</a>
   </div>
-  <div class="caja">
-    <h2>Logs de un puerto</h2>
-    <p>Simulador de 69 equipos portuarios que genera 10 millones de lecturas y las procesa en un clúster de Spark.</p>
-    <p class="hecho">Python, PySpark, Docker. Trabajo universitario de un equipo de seis personas.</p>
-  </div>
+</section>
+<section class="caja aparte">
+  <h2>Mis Cobros</h2>
+  <p>App Android para llevar ventas, stock y cobros de un negocio pequeño, con respaldo automático y sincronización con Mercado Pago.</p>
+  <p class="hecho">Kotlin, Android. El código es privado porque maneja datos de clientes.</p>
 </section>
 </main>
 <footer><a href="https://github.com/SoyPachito">github.com/SoyPachito</a></footer>
