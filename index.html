@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SoyPachito · Portafolio</title>
+<meta name="description" content="Proyectos de un estudiante de Ingeniería en Computación: sensores en 3D, recomendadores, Android y Linux.">
+<meta property="og:title" content="SoyPachito · Portafolio">
+<meta property="og:description" content="Sensores en 3D, recomendadores, Android y Linux.">
+<meta property="og:image" content="https://soypachito.github.io/img/monitor.jpg">
+<meta property="og:url" content="https://soypachito.github.io/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230d1514'/><circle cx='16' cy='16' r='7' fill='%237fd6cd'/></svg>">
+<style>
+:root{--fondo:#0b1110;--panel:#121b19;--linea:#24322f;--texto:#e8efec;--suave:#a3b3ae;--agua:#7fd6cd;--calor:#ffa255;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--texto);font:17px/1.6 Inter,system-ui,sans-serif}
+a{color:var(--agua);text-underline-offset:4px}
+a:focus-visible{outline:2px solid var(--calor);outline-offset:4px;border-radius:4px}
+.ancho{max-width:1080px;margin:auto;padding:0 24px}
+header{padding:72px 0 40px}
+h1{font-size:clamp(2.3rem,6vw,4rem);line-height:1.08;letter-spacing:-.03em;margin:0 0 20px;max-width:15ch;text-wrap:balance}
+header p{color:var(--suave);font-size:1.15rem;max-width:56ch;margin:0 0 24px}
+h2{font-size:1.6rem;letter-spacing:-.015em;line-height:1.2;margin:0 0 10px}
+h2.grupo{margin:88px 0 24px}
+p{margin:0 0 16px;max-width:62ch}
+.hecho{color:var(--suave);font-size:.95rem}
+img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--linea)}
+.boton{display:inline-block;background:var(--agua);color:#06211e;font-weight:700;padding:11px 20px;border-radius:99px;text-decoration:none;margin-right:18px}
+.boton:hover{background:#a2e6df}
+.principal img{margin-bottom:28px}
+.fila{display:grid;grid-template-columns:1.25fr 1fr;gap:44px;align-items:center;margin-top:88px}
+.fila.inversa>:first-child{order:2}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.caja{background:var(--panel);border:1px solid var(--linea);border-radius:14px;padding:26px}
+.caja p:last-child{margin:0}
+footer{margin-top:96px;padding:32px 0 56px;border-top:1px solid var(--linea);color:var(--suave)}
+@media(max-width:760px){header{padding:48px 0 32px}.fila,.dos{grid-template-columns:1fr;gap:24px}.fila{margin-top:64px}.fila.inversa>:first-child{order:0}h2.grupo{margin-top:64px}}
+</style>
+</head>
+<body>
+<div class="ancho">
+<header>
+  <h1>Hago software que se puede ver y tocar</h1>
+  <p>Soy Pachito y estudio Ingeniería en Computación en Chile. Trabajo con sensores, datos, Android y Linux.</p>
+  <a href="https://github.com/SoyPachito">Mi GitHub</a>
+</header>
+<main>
+<section class="principal">
+  <a href="monitor/"><img src="img/monitor.jpg" width="1440" height="900" alt="Modelo 3D de una cámara de cultivo con humidificador, Arduino y Raspberry Pi, junto a un panel con humedad y temperatura"></a>
+  <h2>Monitor 3D de una cámara de hongos</h2>
+  <p>Un Arduino mide humedad y temperatura, una Raspberry Pi envía los datos y el navegador los muestra sobre un modelo 3D que reacciona en vivo. El firmware mantiene la humedad entre 85 % y 92 %.</p>
+  <p class="hecho">TypeScript, Three.js, FastAPI, Arduino, Raspberry Pi</p>
+  <a class="boton" href="monitor/">Abrir la demo</a><a href="https://github.com/SoyPachito/monitor-fructificadora">Ver el código</a>
+</section>
+<section class="fila">
+  <img src="img/recomendador.jpg" width="1000" height="625" loading="lazy" alt="Página de inicio del recomendador con ocho películas sugeridas">
+  <div>
+    <h2>Recomendador de películas</h2>
+    <p>Parte sugiriendo lo más popular, luego usa tus géneros y, con suficientes calificaciones, pasa a un modelo SVD entrenado con 5.000 usuarios y 5.000 películas de MovieLens.</p>
+    <p class="hecho">Python, NumPy, SQLite, Docker</p>
+    <a href="https://github.com/SoyPachito/recomendador-peliculas">Ver el código</a>
+  </div>
+</section>
+<section class="fila inversa">
+  <img src="img/widgets.png" width="420" height="210" loading="lazy" alt="Widget con las listas Ramos, Cursos y Proyectos, y botones Abrir y Retomar">
+  <div>
+    <h2>Mi escritorio en Hyprland</h2>
+    <p>Widgets propios para organizar ramos y proyectos, guardar ventanas ocultas y poner alarmas. Recuerdan su lugar aunque se desconecte una pantalla.</p>
+    <p class="hecho">Python, GTK 4, Lua</p>
+    <a href="https://github.com/SoyPachito/widgets-hyprland">Ver el código</a>
+  </div>
+</section>
+<h2 class="grupo">Con código privado</h2>
+<section class="dos">
+  <div class="caja">
+    <h2>Mis Cobros</h2>
+    <p>App Android para llevar ventas, stock y cobros de un negocio pequeño, con respaldo automático y sincronización con Mercado Pago.</p>
+    <p class="hecho">Kotlin, Android. El código es privado porque maneja datos de clientes.</p>
+  </div>
+  <div class="caja">
+    <h2>Logs de un puerto</h2>
+    <p>Simulador de 69 equipos portuarios que genera 10 millones de lecturas y las procesa en un clúster de Spark.</p>
+    <p class="hecho">Python, PySpark, Docker. Trabajo universitario de un equipo de seis personas.</p>
+  </div>
+</section>
+</main>
+<footer><a href="https://github.com/SoyPachito">github.com/SoyPachito</a></footer>
+</div>
+</body>
+</html>
